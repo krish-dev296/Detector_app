@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PotholeDetector</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+    <string name="initializing_detector">Initializing detector…</string>
+    <string name="model_loaded">Model loaded successfully</string>
+    <string name="model_load_failed">Model loading failed: %1$s</string>
+    <string name="model_not_loaded">Model is not loaded</string>
+    <string name="potholes_detected">Potholes detected: %1$d</string>
+    <string name="detection_error">Detection error: %1$s</string>
+    <string name="camera_active">Live pothole detection active</string>
+    <string name="camera_init_failed">Camera initialization failed: %1$s</string>
+</resources>
